@@ -8132,14 +8132,14 @@
 		(uuid "12246e3a-3b09-41bb-ace2-8bc1e61b125e")
 	)
 	(label "M3"
-		(at 161.29 72.39 0)
+		(at 161.29 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "17192f98-d809-43d3-aa28-dd93a523c139")
+		(uuid "23bd9184-685f-41cf-a57f-3c9f388ba1e7")
 	)
 	(label "UART0_RX"
 		(at 41.91 38.1 180)
@@ -8521,16 +8521,6 @@
 		)
 		(uuid "ba1b0076-3005-4d94-82cf-a19a18d72931")
 	)
-	(label "M4"
-		(at 161.29 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bd31c499-bc8b-4fa9-b590-db7ffa596421")
-	)
 	(label "M1"
 		(at 44.45 83.82 180)
 		(effects
@@ -8570,6 +8560,16 @@
 			(justify right bottom)
 		)
 		(uuid "c472fcc9-a058-4d71-a717-36bff9967b0a")
+	)
+	(label "M4"
+		(at 161.29 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd5edcbd-da91-45d2-b221-2a8a99af69f8")
 	)
 	(label "USB_DP"
 		(at 236.22 124.46 0)
