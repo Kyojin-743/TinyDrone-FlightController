@@ -8884,7 +8884,7 @@
 				)
 			)
 		)
-		(property "MPN" "TM4C123GH6PMT7"
+		(property "MPN" "TM4C123GH6PMI7"
 			(at 59.182 195.326 0)
 			(hide yes)
 			(show_name no)
@@ -8895,7 +8895,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2056380"
+		(property "LCSC" "C544751"
 			(at 55.372 204.978 0)
 			(hide yes)
 			(show_name no)
@@ -9120,7 +9120,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 107.95 83.82 0)
+		(at 107.95 91.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9128,9 +9128,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "05a4d711-16a6-4597-a009-d57ef833f913")
-		(property "Reference" "D2"
-			(at 106.426 79.756 0)
+		(uuid "04714d89-0901-440e-80eb-535fc8a74f78")
+		(property "Reference" "D1"
+			(at 109.474 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9139,8 +9139,8 @@
 				)
 			)
 		)
-		(property "Value" "ORANGE"
-			(at 106.426 81.534 0)
+		(property "Value" "RED"
+			(at 109.5375 94.234 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9150,7 +9150,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 107.95 83.82 0)
+			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9160,8 +9160,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C28310436.pdf"
-			(at 107.95 83.82 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C21260817.pdf"
+			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9171,8 +9171,8 @@
 				)
 			)
 		)
-		(property "Description" "LED ORANGE WATER CLEAR 0402 SMD"
-			(at 107.95 83.82 0)
+		(property "Description" "LED RED WATER CLEAR 0402 SMD"
+			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9183,7 +9183,7 @@
 			)
 		)
 		(property "MFG" "YONGYUTAI"
-			(at 107.95 83.82 0)
+			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9193,8 +9193,8 @@
 				)
 			)
 		)
-		(property "MPN" "YLED0402O"
-			(at 107.95 83.82 90)
+		(property "MPN" "YLED0402R"
+			(at 107.95 91.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9204,8 +9204,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C28310436"
-			(at 107.95 83.82 90)
+		(property "LCSC" "C21260817"
+			(at 107.95 91.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9216,7 +9216,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 107.95 83.82 0)
+			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9227,15 +9227,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "14cdd47e-51f6-46ef-9650-2d4d2946b56d")
+			(uuid "dac8e3c8-c9db-4ca0-be5d-e15fb14de003")
 		)
 		(pin "2"
-			(uuid "13692fbd-d59c-4df6-a94d-35a57f19babf")
+			(uuid "4a288bc4-11a2-4403-b81a-ec392b583841")
 		)
 		(instances
 			(project "MainBoard"
 				(path "/2428416e-9c71-477f-af31-5e125185af4a"
-					(reference "D2")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -9823,129 +9823,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 107.95 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1ff0616a-fbbb-4bd7-9e4d-00810893bf9c")
-		(property "Reference" "D1"
-			(at 106.426 71.628 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RED"
-			(at 106.3625 73.406 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 107.95 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C21260817.pdf"
-			(at 107.95 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LED RED WATER CLEAR 0402 SMD"
-			(at 107.95 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" "YONGYUTAI"
-			(at 107.95 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "YLED0402R"
-			(at 107.95 76.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C21260817"
-			(at 107.95 76.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 107.95 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1f081015-6308-45c6-b173-f811b5eb5c19")
-		)
-		(pin "2"
-			(uuid "d4f7cca3-26bc-4162-a646-f2c2cc01d73a")
-		)
-		(instances
-			(project "MainBoard"
-				(path "/2428416e-9c71-477f-af31-5e125185af4a"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 41.91 63.5 0)
 		(unit 1)
@@ -10318,7 +10195,7 @@
 		(dnp no)
 		(uuid "27a0221b-f47a-47fd-bc20-ce81d9a77acb")
 		(property "Reference" "R4"
-			(at 119.634 89.154 90)
+			(at 116.84 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10328,7 +10205,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 114.3 89.154 90)
+			(at 116.586 89.408 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11475,7 +11352,7 @@
 				)
 			)
 		)
-		(property "MPN" "TM4C123GH6PMT7"
+		(property "MPN" "TM4C123GH6PMI7"
 			(at 149.098 100.076 0)
 			(hide yes)
 			(show_name no)
@@ -11486,7 +11363,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2056380"
+		(property "LCSC" "C544751"
 			(at 152.908 109.728 0)
 			(hide yes)
 			(show_name no)
@@ -13646,7 +13523,7 @@
 		(dnp no)
 		(uuid "903ab264-e4ca-4b15-87ee-b506dbabf15d")
 		(property "Reference" "R1"
-			(at 119.634 73.914 90)
+			(at 116.332 72.136 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13656,7 +13533,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 114.3 73.914 90)
+			(at 116.332 73.914 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13884,129 +13761,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 107.95 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9f8dbfd4-8f71-4e51-89ba-024efb398de0")
-		(property "Reference" "D3"
-			(at 106.426 87.122 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "YELLOW"
-			(at 106.426 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 107.95 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C20608782.pdf"
-			(at 107.95 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LED YELLOW WATER CLEAR 0402 SMD"
-			(at 107.95 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" "YONGYUTAI"
-			(at 107.95 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "YLED0402Y"
-			(at 107.95 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C20608782"
-			(at 107.95 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 107.95 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b78beebc-d49b-4755-b697-7531b35c925a")
-		)
-		(pin "2"
-			(uuid "f12d4a1c-8594-4040-850a-cd8d4d830238")
-		)
-		(instances
-			(project "MainBoard"
-				(path "/2428416e-9c71-477f-af31-5e125185af4a"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 147.32 148.59 0)
 		(unit 1)
@@ -14222,7 +13976,7 @@
 		(dnp no)
 		(uuid "a4b3463d-4ce2-413c-a515-f520f11ccb3b")
 		(property "Reference" "R3"
-			(at 119.634 81.534 90)
+			(at 116.586 79.756 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14232,7 +13986,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 114.3 81.534 90)
+			(at 116.586 81.534 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15037,6 +14791,129 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 107.95 76.2 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bea38707-a9da-4f4d-8679-e2cb9ca28071")
+		(property "Reference" "D3"
+			(at 109.474 80.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "YELLOW"
+			(at 109.474 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+			(at 107.95 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C20608782.pdf"
+			(at 107.95 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LED YELLOW WATER CLEAR 0402 SMD"
+			(at 107.95 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "YONGYUTAI"
+			(at 107.95 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YLED0402Y"
+			(at 107.95 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20608782"
+			(at 107.95 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 107.95 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "389da751-0a1a-4ca2-a1cd-c39a12828e9e")
+		)
+		(pin "2"
+			(uuid "8a4b053c-f2d0-4fc8-bfef-4a896d78ff8c")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/2428416e-9c71-477f-af31-5e125185af4a"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VDD")
 		(at 271.78 35.56 0)
 		(unit 1)
@@ -15109,6 +14986,129 @@
 			(project "MainBoard"
 				(path "/2428416e-9c71-477f-af31-5e125185af4a"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 107.95 83.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c589c378-cfb8-416c-9477-7d455eea17c5")
+		(property "Reference" "D2"
+			(at 109.474 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ORANGE"
+			(at 109.474 86.106 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+			(at 107.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C28310436.pdf"
+			(at 107.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LED ORANGE WATER CLEAR 0402 SMD"
+			(at 107.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "YONGYUTAI"
+			(at 107.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YLED0402O"
+			(at 107.95 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28310436"
+			(at 107.95 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 107.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09d2da9a-2e51-4732-9ac9-904a1ea93d7a")
+		)
+		(pin "2"
+			(uuid "924f4eb8-1fc7-4afa-a78f-fbcc51036628")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/2428416e-9c71-477f-af31-5e125185af4a"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -16662,7 +16662,7 @@
 				)
 			)
 		)
-		(property "MPN" "TM4C123GH6PMT7"
+		(property "MPN" "TM4C123GH6PMI7"
 			(at 159.512 229.616 0)
 			(hide yes)
 			(show_name no)
@@ -16673,7 +16673,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2056380"
+		(property "LCSC" "C544751"
 			(at 155.702 239.268 0)
 			(hide yes)
 			(show_name no)
