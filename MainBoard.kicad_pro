@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 0.5,
-          "width": 0.5
+          "drill": 0.254,
+          "height": 0.508,
+          "width": 0.508
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -81,80 +81,7 @@
           "width": 0.3
         }
       ],
-      "drc_exclusions": [
-        [
-          "annular_width|105181301|52024999|06521db4-bafb-4c04-bd81-de9e629719cc|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "annular_width|105968701|52024999|fdcbb082-471f-4a2b-86ed-9b7835a34d12|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "clearance|104700001|52571799|3a0f4d1e-24bf-4e04-9345-0da962ba6b20|61591ba5-f52c-4089-9648-3001113191e2",
-          ""
-        ],
-        [
-          "clearance|106450001|51478199|3a0f4d1e-24bf-4e04-9345-0da962ba6b20|998e1f00-d7b9-4b6c-9253-2d1ee1d90ddf",
-          ""
-        ],
-        [
-          "clearance|106450001|52571799|3a0f4d1e-24bf-4e04-9345-0da962ba6b20|7f7ce306-8c59-4a64-9060-56ff25d42ac6",
-          ""
-        ],
-        [
-          "courtyards_overlap|108205000|51275000|529d96ff-6312-49ea-8952-c385dec24d21|b37c422e-7cca-4c70-9ef1-bb8cc4e8f637",
-          "Button doesnt overlap with courtyard"
-        ],
-        [
-          "hole_clearance|103450000|48057500|21382e41-baf6-481c-9d10-ef5d2b8ed4c3|94d211f1-2f4d-47c4-a161-10929b67cf26",
-          ""
-        ],
-        [
-          "hole_clearance|103650000|48057500|38c984ce-dc34-42ca-8efb-0ea0cdff902c|94d211f1-2f4d-47c4-a161-10929b67cf26",
-          ""
-        ],
-        [
-          "hole_clearance|97850000|48057500|6a4010a7-b28b-4f81-b1b6-f15d766a8bcb|0d93ef7d-7e0c-4ced-802a-38c6f0e48787",
-          ""
-        ],
-        [
-          "hole_clearance|98050000|48057500|88ffdbe5-ccfa-4e7b-8f52-4221a3887919|0d93ef7d-7e0c-4ced-802a-38c6f0e48787",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|105575001|52024999|b1891cb5-6983-4fb5-953c-702463765d20|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|98640750|45500000|f686916a-5f2f-4edf-a102-04979685cdf0|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "shorting_items|104700001|51478199|1da09b61-6cd9-4310-a56d-62dc515eb7ef|3a0f4d1e-24bf-4e04-9345-0da962ba6b20",
-          ""
-        ],
-        [
-          "silk_edge_clearance|105220000|42000002|52bec93c-ce47-43cc-94db-dc826a74df6a|f21c051d-1753-4007-85c9-9ee6528eb392",
-          ""
-        ],
-        [
-          "silk_edge_clearance|96280000|42000002|52bec93c-ce47-43cc-94db-dc826a74df6a|b24d519f-30e4-457c-99db-a5698fd44f6b",
-          ""
-        ],
-        [
-          "silk_overlap|102840000|50790000|15ab97a5-f6fb-474e-846b-7f5ce835462d|ce91145a-7404-46c9-98da-656e51bd0522",
-          ""
-        ],
-        [
-          "starved_thermal|116700000|74850000|98147710-7bd1-4df8-bbe3-1f1de0796bc4|6bf9903c-eb8e-48f7-a47c-dd9f045cde94|F.Cu",
-          ""
-        ],
-        [
-          "starved_thermal|118800000|72650000|98147710-7bd1-4df8-bbe3-1f1de0796bc4|45103160-d717-4102-8821-508930eec4fa|F.Cu",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -256,6 +183,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -267,6 +195,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -278,6 +207,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -658,8 +588,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -786,6 +716,96 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Link",
+          "name": "LCSC Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LSCS",
+          "name": "LSCS",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LSCS #",
+          "name": "LSCS #",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Digikey",
+          "name": "Digikey",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DigiKey Link",
+          "name": "DigiKey Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser",
+          "name": "Mouser",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Link",
+          "name": "Mouser Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC ",
+          "name": "LCSC ",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC #",
+          "name": "LCSC #",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -844,7 +864,7 @@
         "uuid": "2428416e-9c71-477f-af31-5e125185af4a"
       }
     ],
-    "used_designators": "L1,D1-6,#PWR1-54,C1-35,FID1-4,H1-4,R1-17,J1-4,SW1-2,U1-8,Y1-3",
+    "used_designators": "#PWR1-54,C1-35,D1-6,FID1-4,H1-4,J1-4,L1,R1-17,SW1-2,U1-8,Y1-3",
     "variants": []
   },
   "sheets": [
